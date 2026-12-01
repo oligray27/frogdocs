@@ -21,13 +21,15 @@ The activity feed, newest first.
 | `usernames` | all | Comma-separated usernames to include |
 | `types` | all | Comma-separated activity types to include (see below) |
 
-Activity types: `game_started`, `game_completed`, `game_dnf`, `review_added`, `session_logged`, `wishlist_added`, `list_created`.
+Activity types: `game_started`, `game_completed`, `game_dnf`, `review_added`, `session_logged`, `wishlist_added`, `list_created`, `list_games_added`, `list_liked`, `screenshots_uploaded`, `clips_uploaded`, `badge_earned`.
+
+`id` is a string, unique across types. Four are grouped: `list_games_added`, `screenshots_uploaded` and `clips_uploaded` per list or game per day, and `badge_earned` per person per day, with `item_count` saying how many. `preview` is up to four image URLs (screenshot paths are relative to the API's address; list covers are full URLs), or `null`. `badge_earned` has `badge_label` (the newest that day) and a `game_type` of `badge`; `list_games_added` has `detail`, the game added when there's one; `list_liked` has `list_owner_username` and `list_owner_name`.
 
 ```json
 {
   "activity": [
     {
-      "id": 9012,
+      "id": "a9012",
       "type": "session_logged",
       "game_type": "game",
       "game_id": 12,

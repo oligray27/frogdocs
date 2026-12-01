@@ -51,6 +51,10 @@ Deletes the game and its sessions. Returns `{ "success": true }`.
 
 Moves live service games into your regular games, keeping their sessions (with session tracking on) and screenshots. Returns `{ "moved": [...], "skipped": [...] }`. Games are skipped if you already have a regular game with the same title.
 
+## POST /live-service/:id/move-to-games
+
+Moves one live service game the same way, with no body. Returns the new regular game, or `409` if you already have a regular game with the same title.
+
 ## Sessions
 
 Session objects and fields are the same as for [games](/api-and-integrations/reference/games).

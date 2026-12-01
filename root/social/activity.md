@@ -33,6 +33,12 @@ The **Feed** lists recent activity, newest first, with who did it and when:
 - **Logged a session**
 - **Added to wishlist** (Up Next), only for people who have made their Up Next list public
 - **Created a list**
+- **Added games to a list**, for public lists. Games added in one day show as one entry, with a few of their covers.
+- **Liked a list**, when you could see that list and the person it belongs to
+- **Uploaded screenshots** and **Uploaded clips**, for games that are public. A day's uploads for one game show as one entry. Screenshots marked as spoilers or NSFW still count, but aren't previewed, and nothing shows while it's waiting for moderation.
+- **Earned a badge**. Several badges earned on the same day show as one entry.
+
+These last few include ones from before they were added to Activity, and an upload, list or badge that's deleted, hidden or made private disappears from it too.
 
 Use the two filters at the top to narrow it to particular people (**All users**) or particular kinds of activity (**All activity types**). The clear button resets both.
 

@@ -45,7 +45,7 @@ The Games and Live Service sorts are greyed out while Unify is on, and the merge
 | **Pin Bottom Bar** | Auto-hide / Pinned | The same for the bottom bar on a phone |
 | **Show Steam Title Image** | Show / Hide | Shows a game's logo over its artwork on the details card, in place of its name |
 | **Steam Play Button** | Show / Hide | Shows a **Play** button on your games' details cards that opens them in Steam. See [Steam](/platforms/steam) |
-| **HowLongToBeat** | Show / Hide | Shows the HLTB badge, with how long a game usually takes, on details cards and search results |
+| **HowLongToBeat** | Show / Click to Reveal / Hide | How the HLTB badge, with how long a game usually takes, on details cards and search results works. **Click to Reveal**, the default, keeps the times hidden until you click the badge. **Show** puts a game's main story time on the badge. |
 | **HowLongToBeat on Live Service** | Show / Hide | The same for live service games. Greyed out while **HowLongToBeat** is hidden. |
 | **Online Consensus** | Show / Click to Reveal / Hide | How the Online Consensus badge (the Metascore and the Steam rating) on details cards, game pages and search results works. **Click to Reveal**, the default, keeps the scores hidden until you click the badge, so a low score isn't the first thing you see. **Show** puts both scores on the badge. |
 | **Tablet Mode** | On / Off | Uses the tablet layout on a computer or large screen: the side menu in place of the top and bottom bars, with your library beside the details card. Unfolded phones and small tablets get this layout automatically when held sideways; held upright, they use the phone layout. The window needs to be at least 816 pixels wide and 480 tall. |
