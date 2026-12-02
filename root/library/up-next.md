@@ -36,9 +36,9 @@ Anyone who can see your profile then gets an **Up Next** tab on it, showing your
 When you start playing something on your list:
 
 1. Select it and click **Add to Games** on its details card.
-2. The **Move from Up Next to Games** form opens, with the game's details filled in. Add the platform, start date and anything else, then click **Move to Games**.
+2. The **Move from Up Next to Games** form opens. It's the same form as [adding a game](/library/adding-games), filled in from the Up Next entry, including its platform and Steam link. The start date is today. Check the platforms, change anything else, then click **Move to Games** (or **Move to Live Service**).
 
-The game leaves Up Next and appears in your library. If you've played it before, it's offered as a [replay](/library/replays-and-dnf).
+The game leaves Up Next and appears in your library. If you already have it, you're asked whether to attach it to that entry or log it separately, as when adding from Search. If you've finished it before, it's added as a [replay](/library/replays-and-dnf).
 
 To remove a game without moving it, click **Delete** on its details card, then click it again (it changes to **Confirm?**). **Delete** is also in the **Edit** form.
 

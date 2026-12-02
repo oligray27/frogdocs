@@ -25,6 +25,8 @@ Activity types: `game_started`, `game_completed`, `game_dnf`, `review_added`, `s
 
 `id` is a string, unique across types. Four are grouped: `list_games_added`, `screenshots_uploaded` and `clips_uploaded` per list or game per day, and `badge_earned` per person per day, with `item_count` saying how many. `preview` is up to four image URLs (screenshot paths are relative to the API's address; list covers are full URLs), or `null`. `badge_earned` has `badge_label` (the newest that day) and a `game_type` of `badge`; `list_games_added` has `detail`, the game added when there's one; `list_liked` has `list_owner_username` and `list_owner_name`.
 
+`session_logged` has `played_with`: the people who mirrored that session into their own FrogLog, oldest first, each with `username`, `display_username` and `nickname`, or `null` when nobody did. A mirrored copy isn't listed separately when its original session is in your feed too.
+
 ```json
 {
   "activity": [
@@ -43,7 +45,8 @@ Activity types: `game_started`, `game_completed`, `game_dnf`, `review_added`, `s
       "nickname": null,
       "avatar_url": "/uploads/avatars/…",
       "like_count": 2,
-      "liked_by_me": false
+      "liked_by_me": false,
+      "played_with": [{ "username": "sam", "display_username": "Sam", "nickname": null }]
     }
   ],
   "total": 340,

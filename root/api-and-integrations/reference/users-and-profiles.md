@@ -70,7 +70,7 @@ Clears your presence, unless a Quick Session or automatic tracking session is ru
 | Endpoint | Returns |
 |---|---|
 | `GET /users` | Everyone you can see, with `username`, `display_username`, `avatar_url`, `game_count`, `total_hours`, `ls_game_count`, `ls_total_hours`, `hours_last_7_days`, `latest_game`, `now_playing` and `last_seen_at` |
-| `GET /users/:username` | Their profile: `bio`, `top_games`, `display_username`, `following_count`, `follower_count`, `like_count`, `public_list_count`, `now_playing`, `last_seen_at`, and their profile card's look |
+| `GET /users/:username` | Their profile: `bio`, `top_games`, `display_username`, `following_count`, `follower_count`, `like_count`, `public_list_count`, `now_playing`, `last_seen_at`, their profile card's look, and `has_screenshots`, `has_clips`, `has_trophies` and `has_badges`: whether those parts of their profile have anything you can see |
 | `GET /users/:username/games` | Their public games |
 | `GET /users/:username/games/:id/sessions` | A game's public sessions |
 | `GET /users/:username/live-service` | Their public live service games |

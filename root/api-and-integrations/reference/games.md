@@ -70,6 +70,8 @@ Send any of the game fields above. Most useful:
 | `title` | yes | |
 | `platform_chips` | | Array of platform names, for example `["PS5"]` |
 | `steam_app_id` | | Links the game to Steam |
+| `steam_reference_app_id` | | A Steam app ID for the store page only, when you aren't playing it on Steam. Ignored if you send `steam_app_id` |
+| `up_next_id` | | An [Up Next](/api-and-integrations/reference/up-next) item's `id`. Once the game is added (or attached to one you have), that item is removed from Up Next |
 | `start_date`, `end_date`, `hours_played`, `rating`, `dnf`, `review` | | |
 | `session_tracking` | | `true` to log hours as sessions |
 | `is_public` | | Defaults to public |

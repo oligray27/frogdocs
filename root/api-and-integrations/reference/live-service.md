@@ -33,7 +33,7 @@ Lists your live service games, most recently played first.
 
 ## POST /live-service
 
-Adds a live service game. Send the same fields as for a game, plus `live_service_status` (`"active"` or `"dormant"`, default `"active"`). `409` if you already have a live service game with that title.
+Adds a live service game. Send the same fields as for a game, plus `live_service_status` (`"active"` or `"dormant"`, default `"active"`). `platform_chips` and `up_next_id` work as for [`POST /games`](/api-and-integrations/reference/games). `409` if you already have a live service game with that title.
 
 ## PUT /live-service/:id
 

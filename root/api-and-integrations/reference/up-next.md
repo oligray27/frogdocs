@@ -66,7 +66,11 @@ Sets the order of your list, first to last. Returns `{ "success": true }`.
 
 ## POST /wishlist/:id/move-to-games
 
-Moves an item into your games, as when you click **Add to Games**. Send the new game's fields, as for [`POST /games`](/api-and-integrations/reference/games): for example `start_date`, `hours_played`, `rating`, `session_tracking`. Returns `{ "success": true }`.
+Moves an item into your games. Send the new game's fields, as for [`POST /games`](/api-and-integrations/reference/games): for example `start_date`, `hours_played`, `rating`, `session_tracking`. Anything you leave out comes from the item: its details, cover, platform, `is_public` and Steam link (as a store page only if `steam_link_confirmed` is `false`). Returns `{ "success": true, "game": {...} }`.
+
+It's added exactly as `POST /games` would add it, except that if you already have the game, it's added as a replay of that one rather than returning `409`. Send `confirm_action: "attach"` to attach it to that game instead.
+
+You can also add it with `POST /games` and its `up_next_id`, which is what the site does: that asks you first when you already have the game.
 
 ## POST /wishlist/:id/move-to-live-service
 
