@@ -19,16 +19,24 @@ This section covers:
 - [Notifications](/social/notifications): the bell and your Inbox
 - [Privacy](/social/privacy): what other people can see, and hiding from specific users
 
-## The Social page
+## The social pages
 
-Open **Social** from the navigation. It has two tabs:
+**Activity** and **People** are in the navigation bar. On a phone they're in the menu, along with **Highlights**, and you can add any of them to your bottom navigation bar.
+
+- **Activity**: the [Feed](/library/sessions#the-feed), which you can search by hashtag, person, game or text, with who's online and Highlights beside it. See [Activity](/social/activity).
+- **Highlights** (phones): Activity's Highlights and New From Friends, which a computer shows beside the Feed.
+- **People**: everyone on FrogLog, described below.
+
+### People
+
+The **People** page has two views:
 
 - **All Users**: everyone on FrogLog.
 - **Following**: just the people you follow.
 
 Use **Search users...** to find someone by name.
 
-![The Social page, showing a few user cards](/assets/fl-social/socialpage.webp)
+![The People page, showing a few user cards](/assets/fl-social/socialpage.webp)
 
 ### User cards
 
@@ -47,11 +55,11 @@ At the bottom of each card:
 | **View Profile** | Opens their FrogLog |
 | **Follow** / **Unfollow** | Follow or stop following them |
 | **Set nickname** | Give them a name that only you see, everywhere in FrogLog. Clear it to go back to their username. |
-| **Hide user** | Remove them from your Social page. Unhide them from **Manage hidden users** in the toolbar. |
+| **Hide user** | Remove them from your People page. Unhide them from **Manage hidden users** in the toolbar. |
 
 Click a card to see their **profile card**, with their bio, stats, favourite games, Trophy Cabinet, Screenshot Showcase, and follower and like counts.
 
-![A user's profile card opened from the Social page](/assets/fl-social/customprofilecard.webp){width=60%}
+![A user's profile card opened from the People page](/assets/fl-social/customprofilecard.webp){width=60%}
 
 ### Following
 

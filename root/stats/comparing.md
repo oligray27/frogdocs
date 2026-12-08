@@ -12,7 +12,7 @@ You can put your stats side by side with anyone you follow.
 
 ## Starting a comparison
 
-On your **Stats** page, open **Compare against** and pick someone. Only people you follow are listed. Follow people from the [Social](/social) page first.
+On your **Stats** page, open **Compare against** and pick someone. Only people you follow are listed. Follow people from the [People](/social#people) page first.
 
 You can also open someone's FrogLog and go to their **Stats** tab, which shows their stats compared with yours.
 

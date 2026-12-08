@@ -14,7 +14,7 @@ Look up games in FrogLog's game index, which is built from IGDB.
 
 | Query | Notes |
 |---|---|
-| `q` | Search text, or `appid:<number>` to look up a Steam app ID |
+| `q` | Search text, `appid:<number>` to look up a Steam app ID, or `igdb:<number>` to look up an IGDB game ID |
 
 ```bash
 curl "https://api.froglog.co.uk/api/search?q=hades" \

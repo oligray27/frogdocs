@@ -100,7 +100,7 @@ All of these except `GET /users` also work without a token, but only for people 
 | `GET /users/me/nicknames` | Nicknames you've set: `[{ target_username, nickname }]` |
 | `PUT /users/me/nicknames/:username` | Set a nickname: `{ "nickname": "Al" }` |
 | `DELETE /users/me/nicknames/:username` | Remove a nickname |
-| `GET /users/me/hidden` | People you've hidden from your Social page |
+| `GET /users/me/hidden` | People you've hidden from your People page |
 | `PUT /users/me/hidden/:username` | Hide someone |
 | `DELETE /users/me/hidden/:username` | Unhide |
 | `GET /users/me/invisibility` | Your [Invisible To](/social/privacy) list |

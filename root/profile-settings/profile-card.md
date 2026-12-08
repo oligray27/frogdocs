@@ -9,7 +9,7 @@ leafwiki_last_author_id: 6AZN8grDR
 ---
 # Profile Card
 
-Your **profile card** is what people see when they click on you, for example on the Social or Activity pages. A smaller version, the **mini profile card**, is what appears on the Social page. Customise both in **Profile > Settings > Profile Card**.
+Your **profile card** is what people see when they click on you, for example on the People or Activity pages. A smaller version, the **mini profile card**, is what appears on the People page. Customise both in **Profile > Settings > Profile Card**.
 
 Use **Preview Profile Card** and **Preview Mini Profile Card** to see how they look to other people.
 

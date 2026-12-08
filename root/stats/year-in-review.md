@@ -12,7 +12,7 @@ Your Year in Review is one page about your year on FrogLog: what you played, how
 
 ## When it's ready
 
-Each year's Review comes out on **1 January** of the following year, so your 2026 Year in Review opens on 1 January 2027. Reviews for 2024 and 2025 open on the same day. FrogLog didn't log sessions back then, so those are built from your games' total hours, completions and trophies. You get a notification when it's ready, and a **Year in Review** menu appears on your [Stats](/stats) page, listing the years you can open.
+Each year's Review comes out on **1 January** of the following year, so your 2026 Year in Review opens on 1 January 2027. Reviews for earlier years, back to 2016, open on the same day. FrogLog didn't log sessions back then, so those are built from your games' total hours, completions and trophies. You get a notification when it's ready, and a **Year in Review** menu appears on your [Stats](/stats) page, listing the years you have something in.
 
 Before then the page shows how many days are left. Everything you log until the end of the year counts.
 
@@ -65,6 +65,24 @@ Once it's shared:
 - Anyone who can see your profile can open it, from the **Year in Review** menu on your **Stats** tab or from the link. Your [privacy settings](/social/privacy) still apply: people on your **Invisible To** list can't see it, and people without an account can only see it if your profile is visible outside FrogLog.
 - **Private games still count** in your totals, top-game shares and charts, but other people don't see their names, covers or trophies. Your top five can be shorter for them, and private games show as **Private games** in your streak.
 
-Set it back to **Private** to stop sharing at any time. Each year is shared separately.
+Set it back to **Private** to stop sharing at any time. Each year is shared separately, but other people can only open the latest year's Review: when the next one comes out, your older ones are only visible to you.
 
-To see someone else's, open their FrogLog and go to their **Stats** tab. If they've shared a Year in Review, there's a **Year in Review** menu beside **Compare**, listing the years they've shared.
+When you post the link, it shows a preview card with your year, your games and hours, and your top three covers.
+
+## Exporting for socials
+
+**Export**, at the top of the page, opens **Export For Socials**. It has a tall image of each section, sized for stories on Instagram, TikTok and similar apps. Use the arrows (or swipe) to page through them, click the image in the middle to tick it, and do the same for each one you want (or click **Select all**), then click **Save**. Each image has one of your games' art behind it; switch **Cover art** to **Gradient** for coloured backgrounds instead. On a computer it downloads them, in one zip file if you picked more than one.
+
+On a phone or tablet it fills the screen and there's nothing to tick: swipe to the image you want and tap **Save image**. In your phone's browser that opens the share sheet with the image attached.
+
+You don't need to share your Year in Review first. You can only export your own, not someone else's.
+
+The images show what other people would see, so private games are left out of them, even your own.
+
+> **[Screenshot]** Export For Socials, with one image marked for export.
+
+In the Android app, **Save** saves the image straight to your **Downloads**, so it shows in your gallery's recent photos. If you don't see **Export** there, update the app.
+
+On your Year in Review, the menu at the top beside the year lists the people you follow who've shared theirs for that year. Pick one to open it, or **You** to go back to yours. The menu only appears once someone you follow has shared that year.
+
+To see someone else's, open their FrogLog and go to their **Stats** tab. If they've shared the latest Year in Review, there's a **Year in Review** menu beside **Compare**.

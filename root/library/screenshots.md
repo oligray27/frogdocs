@@ -15,7 +15,7 @@ You can attach up to 10 screenshots to each game in your library.
 
 1. Select the game and click **Screenshots** on its details card. The number next to it is how many it has.
 2. Click **Add Photo** and choose an image. JPG, PNG, GIF and WebP files up to 10 MB are accepted.
-3. In **Tag Screenshot**, tick **Contains spoilers** or **NSFW** if they apply, and add an optional **Caption**.
+3. In **Tag Screenshot**, tick **Contains spoilers** or **NSFW** if they apply, and add an optional **Caption**. Captions can include [hashtags](/library/sessions#hashtags).
 4. Click **Upload**.
 
 ![The Screenshots window for a game, with the Add Photo tile](/assets/fl-library-screenshots/screenshotwindow.webp){width=75%}

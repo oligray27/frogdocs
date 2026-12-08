@@ -8,9 +8,9 @@ leafwiki_last_author_id: system
 ---
 # Activity
 
-The **Activity** page shows what you and the people you follow have been playing. It has three parts: Online Now, the Feed, and Highlights.
+The **Activity** page (in the navigation bar) shows what people have been playing. It has three parts: Online Now, the Feed, and Highlights.
 
-If you don't follow anyone yet, you'll only see your own activity. Follow people from the [Social](/social) page to fill it up.
+Online Now and Highlights cover you and the people you follow. Follow people from the [People](/social#people) page to fill them up.
 
 ![The Activity page on desktop, with Online Now, the feed and Highlights](/assets/fl-social-activity/activitypage.webp)
 
@@ -24,33 +24,13 @@ On a phone, a scrolling strip under the navigation bar shows who's playing right
 
 ## Feed
 
-The **Feed** lists recent activity, newest first, with who did it and when:
-
-- **Started a game**
-- **Finished a game**
-- **Gave up on a game** (DNF)
-- **Wrote a review**
-- **Logged a session**
-- **Added to wishlist** (Up Next), only for people who have made their Up Next list public
-- **Created a list**
-- **Added games to a list**, for public lists. Games added in one day show as one entry, with a few of their covers.
-- **Liked a list**, when you could see that list and the person it belongs to
-- **Uploaded screenshots** and **Uploaded clips**, for games that are public. A day's uploads for one game show as one entry. Screenshots marked as spoilers or NSFW still count, but aren't previewed, and nothing shows while it's waiting for moderation.
-- **Earned a badge**. Several badges earned on the same day show as one entry.
-
-These last few include ones from before they were added to Activity, and an upload, list or badge that's deleted, hidden or made private disappears from it too.
-
-Use the two filters at the top to narrow it to particular people (**All users**) or particular kinds of activity (**All activity types**). The clear button resets both.
-
-Click a game's name to open its [game page](/social/game-pages), or anywhere else on the row to open the entry it's about, such as the game in that person's FrogLog or their list. Click a person's name to see their profile card.
-
-You can [like](/social/likes) sessions straight from the feed.
+The middle of the page is the **Feed**: sessions with notes, the days people played, screenshots, clips, reviews, games started, finished or given up on, Up Next and list additions, and badges, newest first. Search it, filter it with `from:`, `game:`, `#` and `has:`, and switch between **Following** (the default) and **Everyone** with the button beside the search box. More loads as you scroll. See [The Feed](/library/sessions#the-feed) for everything it shows and how searching works.
 
 Your own activity is included. To see only other people's, set **Profile > Settings > Social Visibility > Show My Own Activity** to **Hide**.
 
 ## Highlights
 
-**Highlights** gathers leaderboards and totals across you and the people you follow. Click a person's name in a tile to see their profile card.
+**Highlights** gathers leaderboards and totals across you and the people you follow. Click a person's name in a tile to see their profile card. On a phone, Highlights and New From Friends are a page of their own, **Highlights**, in the menu.
 
 ![The Highlights tab](/assets/fl-social-activity/highlights.webp)
 

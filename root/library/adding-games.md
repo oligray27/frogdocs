@@ -29,7 +29,7 @@ Swipe a row on a phone, or use its arrows on a computer. Start typing to swap th
 
 Type all or part of a game's title. Results come from FrogLog's own game index, which is built from IGDB, so they include console, PC and older games.
 
-If you know a game's Steam app id, you can search for it directly, for example `appid:524220`.
+If you know a game's Steam app id, you can search for it directly, for example `appid:524220`. You can do the same with an IGDB id, for example `igdb:405460`.
 
 Search results and the rows above both show games as covers. Click a cover to open the game's [game page](/social/game-pages), with its details, who on FrogLog has played it, reviews, screenshots and more.
 

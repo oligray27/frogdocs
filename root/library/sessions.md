@@ -33,6 +33,41 @@ Each person you tag gets a [notification](/social/notifications) linking to the 
 
 Tag people by the name you see for them, including a nickname you've given them. Everyone reading the note sees each tagged person under the name they know them by, and tagged names link to that person's profile.
 
+## Hashtags
+
+Add **#** and a word to a session's notes, or to a screenshot or clip caption, for example "#coop" or "#NoHitRun". Typing **#** suggests hashtags you've used before. Hashtags start with a letter and can contain letters, numbers and underscores, and capitals don't matter: #Coop and #coop are the same tag. They don't notify anyone.
+
+Click a hashtag to see every session, screenshot and clip with that tag that you can see, newest first, on the [Feed](#the-feed).
+
+## The Feed
+
+The **Feed**, on the [Activity](/social/activity) page, gathers what you can see from the people you follow (or everyone on FrogLog, with the button beside the search box): screenshots, clips and sessions whose notes someone wrote, along with games people started, finished or gave up on, reviews, games added to Up Next, lists made or added to, and badges earned. Sessions, screenshots, clips and reviews are full posts, with the game's cover beside them; a review shows its rating and text. The rest show as a single line, for example "Sam finished and rated Hades ★★★★½ in 42h over 18 sessions". When someone does several things with one game within a day, like finishing it and then reviewing it, they're joined into one post: "Sam finished and reviewed Hades". Screenshots and clips uploaded within 3 hours of a session on the same game show in the post of whichever session was logged nearest to them, each with its caption; like or report one by opening it. A [replay](/library/replays-and-dnf) reads "Sam started a replay of Hades". Giving up shows the rating and hours so far, and badges show the badges earned that day. Ratings show as stars or a percentage, whichever you've chosen in your settings. Sessions with automatic notes, like "Session auto submitted via Steam" or the auto-submit note you've set for a platform, and sessions without notes, are gathered into one line per game per day: "Sam played Hades for 4h 20m over 3 sessions". Imported sessions, Sync Playtime and sessions under 15 minutes aren't included.
+
+When you're signed in, switch between **Everyone** and **Following** with the button next to the search box. Its icon shows which you're seeing (a group of people for Everyone, the Follow button's tick for Following); click it to choose. **Following** shows only the people you follow, and you too if **Show My Own Activity** is on in **Settings > Social Visibility**, like the Activity log.
+
+Narrow it down with the search box. Type words and press Enter to find posts containing them. Click the box to see the filters you can use: **From a specific person** (`from:`), **About a specific game** (`game:`), **Tagged with a hashtag** (`#`) and **Includes a type of post** (`has:`). Pick one, or type it, and it lists the people, games or hashtags with the most posts lately, or every type of post; keep typing to find others. Pick one and it's added to the box. Click the **✕** on one to remove it.
+
+The filters work like Discord's search: screenshots from Sam show in the box as `from: Sam` and `has:screenshot`. Type them yourself if you like: `from:` (or `@`) followed by a name, `game:` followed by a game's title, or `has:` followed by `started`, `finished`, `dropped`, `review`, `session`, `upnext`, `list`, `screenshot`, `clip` or `badge`. Picking more than one person or kind shows posts matching any of them.
+
+- Press **Enter** to search for the words you've typed. That finds notes, captions and clip names containing them.
+- Start with **#** to see only hashtags, or **@** to see only people. People are found by the name you see or by their @username. Type someone's whole name or @username and press **Enter** to add them, or type a whole @username or hashtag and press **Space**.
+- Use the arrow keys or **Tab** to move through the suggestions, and **Enter** to pick one.
+- The word you've typed is always offered as a hashtag at the end of the hashtags, so you can search for a hashtag nobody has used where you can see yet.
+
+Add as many as you like. Results must have every hashtag and every piece of text you add, and come from any of the people and games. Searching for a hashtag or text shows only posts with that in them: session notes, captions, clip names and reviews. For example, #coop, "boss", Reayon and Sam shows posts by Reayon or Sam that have #coop and mention "boss".
+
+Until you search, the Feed shows everything together. Once you've added something to the box, tabs appear below it: **All**, **Sessions** and **Media** (screenshots and clips), each with how many results it has. It opens on **All**.
+
+Each result shows who posted it, the game and when. Click a screenshot to view it full size, a clip to play it, or the game's name to go to the session or media on that person's profile. Scroll down for older ones.
+
+When someone posts several screenshots together, they show one at a time, each with its own caption. Swipe, use the arrows (with a mouse), or click the dots under them to move between them.
+
+A session's hashtags show on their own line under its notes. Click one to add it to the search.
+
+Click the heart under a session, clip or screenshot to like it. The **⋯** in its top right corner has **Go to Session** (or Clip, or Screenshot), which opens it on that person's profile, **View Game Page**, and **Report** to [report](/social/privacy) it. On a set of screenshots, the heart and **⋯** are for the screenshot showing.
+
+A screenshot or clip marked as a spoiler or NSFW is blurred until you tap it. Spoiler notes and tags, and the captions of spoiler or NSFW screenshots and clips, are blacked out until you click them, the same as `||spoiler||` text in reviews. Uncovering a screenshot or clip shows its caption too. Who posted it and the game still show. Sessions hidden from public, games without **Public Sessions** and private games don't show up. Your own private sessions with a hashtag show only to you.
+
 ### Mirroring a session you're tagged in
 
 If someone tags you, you can copy their session into your own FrogLog. Open the session from the notification (or find it in their sessions), and click the **Mirror to my FrogLog** button next to the heart.

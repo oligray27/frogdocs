@@ -40,7 +40,7 @@ Beside the cards, **Hours per Day** charts each day's playtime, with each bar sp
 Below them:
 
 - **Played This Week** lists every game you played, most hours first, with how many sessions.
-- **Weekly Leaderboard** ranks you and the people you follow by hours played in the last 7 days. Whoever's on top wears the same gold crown as on the [Social](/social) page. Click a name to open their profile card. This only appears on your own stats.
+- **Weekly Leaderboard** ranks you and the people you follow by hours played in the last 7 days. Whoever's on top wears the same gold crown as on the [People](/social#people) page. Click a name to open their profile card. This only appears on your own stats.
 
 On someone else's stats, the Weekly Summary follows the [Compare](/stats/comparing) menu, so each card and each day shows both of you. On your own stats it always shows just you.
 
