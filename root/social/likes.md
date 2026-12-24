@@ -13,16 +13,18 @@ Show some love for other people's gaming by liking it. Look for the heart button
 - **Games** in someone's library, on the details card
 - **Reviews**, on the **Review** tab of a game's details card
 - **Sessions**, in a game's sessions list and in the Activity feed
-- **Screenshots**
+- **Screenshots** and **clips**
 - **Lists**
+- **One-line posts** in the Activity feed. The like goes to the game, the list, or the first of that day's sessions
+- [Comments](/social/comments)
 
 Click the heart to like something, and click it again to take your like back.
 
-![A details card with the heart button, and the "Liked by" list showing](/assets/fl-social-likes/detailscardshowinglikes.webp)
+> **[Screenshot]** A details card with the heart and comment buttons. Replaces the old one, which showed the "Liked by" list.
 
 ## Likes on your own things
 
-You can't like your own games, reviews, sessions, screenshots or lists. Instead, the heart shows how many likes they have. Hover over it (or tap it) to see **Liked by**, with the names of who liked it.
+You can't like your own things. Once other people have liked something of yours, it shows a filled heart with the number of likes.
 
 Your profile card shows how many likes you've received in total.
 
@@ -30,4 +32,4 @@ When someone likes something of yours, you get a [notification](/social/notifica
 
 ## Who can like what
 
-People can only like what they can see. Private games, private sessions and private lists can't be liked by anyone else. See [Privacy](/social/privacy).
+People can only like what they can see. Private games, private sessions and private lists can't be liked by anyone else. If either of you has [blocked](/social/privacy#blocking-someone) the other, you can't like each other's things. See [Privacy](/social/privacy).

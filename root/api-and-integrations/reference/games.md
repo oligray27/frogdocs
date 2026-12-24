@@ -43,6 +43,7 @@ Your library of regular games. For live service games, see [Live Service](/api-a
 | `total_hours`, `session_count`, `last_session_date` | Totals from the game's sessions |
 | `last_session_logged_at` | When the most recent session was logged, as a full timestamp. Use it to order games played on the same day. |
 | `like_count`, `liked_by_me`, `review_like_count`, `review_liked_by_me` | Likes on the game and its review |
+| `comment_count` | [Comments](/api-and-integrations/reference/comments) on the game. `0` while it's private. |
 | `screenshot_count` | |
 | `steam_tags` | Up to ten of the game's Steam user tags, strongest first, as `{ id, name }`, leaving out ones about how a game is played or sold (Singleplayer, Co-op, Indie, Free to Play and so on). `[]` when the game has no Steam match. Read-only: genre is separate and unchanged. |
 
@@ -142,7 +143,7 @@ Sessions for one game. For all your sessions at once, see [Sessions](/api-and-in
 | `sync_ref` | string | Your own ID, if you sent one |
 | `source` | string | Where the session came from: `manual`, `quick_session`, `lilypad`, `api` (logged with an API key), `steam`, `psn`, `xbox`, `switch`, `import`, `pre_tracked` or `mirror`. `null` for sessions logged before this field was added (November 2026) |
 | `created_at` | timestamp | |
-| `like_count`, `liked_by_me` | | Only in `GET` |
+| `like_count`, `liked_by_me`, `comment_count` | | Only in `GET` |
 
 ### GET /games/:id/sessions
 

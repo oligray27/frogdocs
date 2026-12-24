@@ -12,6 +12,7 @@
     "fl-api-ref-activity",
     "fl-api-ref-users",
     "fl-api-ref-likes",
+    "fl-api-ref-comments",
     "fl-api-ref-notifications",
     "fl-api-ref-badges",
     "fl-api-ref-export"

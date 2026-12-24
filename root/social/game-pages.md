@@ -71,7 +71,7 @@ Everyone who has the game in their FrogLog: you first, then the people you follo
 
 **Screenshots** and **Clips** show everyone's, with who uploaded each in the corner. Click one to view it. Screenshots and clips marked as a spoiler or NSFW aren't shown on game pages.
 
-Use the flag on a review, screenshot or clip to report it to FrogLog's admins.
+To report something to FrogLog's admins, use the flag on a review, or open a screenshot or clip and choose **Report** from its **⋯** menu.
 
 ## More in the series, and Games Like This
 

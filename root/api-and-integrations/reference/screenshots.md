@@ -24,7 +24,7 @@ Screenshots on your games. Each game can have up to 10, and you can pin up to 10
 | `pinned`, `pin_order` | Whether it's in your Media Showcase, and where |
 | `display_order` | Position among the game's screenshots |
 | `created_at` | |
-| `like_count`, `liked_by_me` | In list responses |
+| `like_count`, `liked_by_me`, `comment_count` | In list responses |
 
 Screenshot endpoints take a game ID without saying which kind of game it is. FrogLog checks your regular games first, then your live service games. Because the two have separate IDs, a regular game and a live service game can share a number, and in that case the regular game is used.
 

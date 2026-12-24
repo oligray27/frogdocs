@@ -41,7 +41,7 @@ Click a hashtag to see every session, screenshot and clip with that tag that you
 
 ## The Feed
 
-The **Feed**, on the [Activity](/social/activity) page, gathers what you can see from the people you follow (or everyone on FrogLog, with the button beside the search box): screenshots, clips and sessions whose notes someone wrote, along with games people started, finished or gave up on, reviews, games added to Up Next, lists made or added to, and badges earned. Sessions, screenshots, clips and reviews are full posts, with the game's cover beside them; a review shows its rating and text. The rest show as a single line, for example "Sam finished and rated Hades ★★★★½ in 42h over 18 sessions". When someone does several things with one game within a day, like finishing it and then reviewing it, they're joined into one post: "Sam finished and reviewed Hades". Screenshots and clips uploaded within 3 hours of a session on the same game show in the post of whichever session was logged nearest to them, each with its caption; like or report one by opening it. A [replay](/library/replays-and-dnf) reads "Sam started a replay of Hades". Giving up shows the rating and hours so far, and badges show the badges earned that day. Ratings show as stars or a percentage, whichever you've chosen in your settings. Sessions with automatic notes, like "Session auto submitted via Steam" or the auto-submit note you've set for a platform, and sessions without notes, are gathered into one line per game per day: "Sam played Hades for 4h 20m over 3 sessions". Imported sessions, Sync Playtime and sessions under 15 minutes aren't included.
+The **Feed**, on the [Activity](/social/activity) page, gathers what you can see from the people you follow (or everyone on FrogLog, with the button beside the search box): screenshots, clips and sessions whose notes someone wrote, along with games people started, finished or gave up on, reviews, games added to Up Next, lists made or added to, and badges earned. Sessions, screenshots, clips and reviews are full posts, with the game's cover beside them; a review shows its rating and text. The rest show as a single line, for example "Sam finished and rated Hades ★★★★½ in 42h over 18 sessions". When someone does several things with one game within a day, like finishing it and then reviewing it, they're joined into one post: "Sam finished and reviewed Hades". A [replay](/library/replays-and-dnf) reads "Sam started a replay of Hades". Giving up shows the rating and hours so far, and badges show the badges earned that day. Ratings show as stars or a percentage, whichever you've chosen in your settings. Sessions with automatic notes, like "Session auto submitted via Steam" or the auto-submit note you've set for a platform, and sessions without notes, are gathered into one line per game per day: "Sam played Hades for 4h 20m over 3 sessions". Imported sessions, Sync Playtime and sessions under 15 minutes aren't included.
 
 When you're signed in, switch between **Everyone** and **Following** with the button next to the search box. Its icon shows which you're seeing (a group of people for Everyone, the Follow button's tick for Following); click it to choose. **Following** shows only the people you follow, and you too if **Show My Own Activity** is on in **Settings > Social Visibility**, like the Activity log.
 
@@ -49,12 +49,12 @@ Narrow it down with the search box. Type words and press Enter to find posts con
 
 The filters work like Discord's search: screenshots from Sam show in the box as `from: Sam` and `has:screenshot`. Type them yourself if you like: `from:` (or `@`) followed by a name, `game:` followed by a game's title, or `has:` followed by `started`, `finished`, `dropped`, `review`, `session`, `upnext`, `list`, `screenshot`, `clip` or `badge`. Picking more than one person or kind shows posts matching any of them.
 
-- Press **Enter** to search for the words you've typed. That finds notes, captions and clip names containing them.
+- Press **Enter** to search for the words you've typed. That looks at the whole post: names, game titles, notes, captions, reviews, lists and badges.
 - Start with **#** to see only hashtags, or **@** to see only people. People are found by the name you see or by their @username. Type someone's whole name or @username and press **Enter** to add them, or type a whole @username or hashtag and press **Space**.
 - Use the arrow keys or **Tab** to move through the suggestions, and **Enter** to pick one.
 - The word you've typed is always offered as a hashtag at the end of the hashtags, so you can search for a hashtag nobody has used where you can see yet.
 
-Add as many as you like. Results must have every hashtag and every piece of text you add, and come from any of the people and games. Searching for a hashtag or text shows only posts with that in them: session notes, captions, clip names and reviews. For example, #coop, "boss", Reayon and Sam shows posts by Reayon or Sam that have #coop and mention "boss".
+Add as many as you like. Results must have every hashtag and every piece of text you add, and come from any of the people and games. Searching for a hashtag or text shows only posts with that in them. For example, #coop, "boss", Reayon and Sam shows posts by Reayon or Sam that have #coop and mention "boss".
 
 Until you search, the Feed shows everything together. Once you've added something to the box, tabs appear below it: **All**, **Sessions** and **Media** (screenshots and clips), each with how many results it has. It opens on **All**.
 
@@ -64,7 +64,7 @@ When someone posts several screenshots together, they show one at a time, each w
 
 A session's hashtags show on their own line under its notes. Click one to add it to the search.
 
-Click the heart under a session, clip or screenshot to like it. The **⋯** in its top right corner has **Go to Session** (or Clip, or Screenshot), which opens it on that person's profile, **View Game Page**, and **Report** to [report](/social/privacy) it. On a set of screenshots, the heart and **⋯** are for the screenshot showing.
+Click the heart under a session, clip or screenshot to like it, and the speech bubble to read and write [comments](/social/comments). The **⋯** in its top right corner has **Go to Session** (or Clip, or Screenshot), which opens it on that person's profile, **View Game Page**, and **Report** to [report](/social/privacy) it. On a set of screenshots, the heart, comments and **⋯** are for the screenshot showing.
 
 A screenshot or clip marked as a spoiler or NSFW is blurred until you tap it. Spoiler notes and tags, and the captions of spoiler or NSFW screenshots and clips, are blacked out until you click them, the same as `||spoiler||` text in reviews. Uncovering a screenshot or clip shows its caption too. Who posted it and the game still show. Sessions hidden from public, games without **Public Sessions** and private games don't show up. Your own private sessions with a hashtag show only to you.
 
@@ -97,6 +97,8 @@ Each session has buttons to:
 - **Mark as spoiler**: hides the notes behind "Note may contain spoilers. Click to reveal anyway." ("Spoilers inside. Tap to reveal." on a phone).
 - **Edit** or **Delete** the session.
 
+A session that has [likes](/social/likes) or [comments](/social/comments) shows how many. Click the speech bubble to open its comments.
+
 ![The sessions table, showing the visibility, spoiler, edit and delete buttons on a row](/assets/fl-library-sessions/sessiontable.webp)
 
 ## Quick Session
@@ -119,7 +121,7 @@ Quick Session also works for games without session tracking: the time is simply 
 
 While a Quick Session is running, you show as playing that game in Online Now on the [Activity](/social/activity) page. You drop off Online Now while it's paused.
 
-In the [Android app](/android-app#playing-games-on-your-phone), a Quick Session you start on your phone also shows in your notifications, with buttons to pause, resume and stop it, and **Play on Phone** starts one and opens the game's app in a single tap.
+The [Android app](/android-app#widgets) has a **Current Activity** widget, so you can pause, resume and stop a Quick Session from your home screen.
 
 ### Sessions tracked by LilyPad
 

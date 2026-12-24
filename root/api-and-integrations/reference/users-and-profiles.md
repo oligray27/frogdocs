@@ -93,7 +93,7 @@ All of these except `GET /users` also work without a token, but only for people 
 | `PUT /users/me/following/:username` | Follow someone. They get a notification. |
 | `DELETE /users/me/following/:username` | Unfollow |
 
-## Nicknames, hiding and invisibility
+## Nicknames, hiding, invisibility and blocking
 
 | Endpoint | Does |
 |---|---|
@@ -106,6 +106,9 @@ All of these except `GET /users` also work without a token, but only for people 
 | `GET /users/me/invisibility` | Your [Invisible To](/social/privacy) list |
 | `PUT /users/me/invisibility/:username` | Add or change someone: `{ "mode": "presence" }` (Online & Sessions) or `{ "mode": "full" }` (Whole Account) |
 | `DELETE /users/me/invisibility/:username` | Remove someone |
+| `GET /users/me/blocks` | People you've [blocked](/social/privacy#blocking-someone) |
+| `PUT /users/me/blocks/:username` | Block someone |
+| `DELETE /users/me/blocks/:username` | Unblock them |
 
 ## Deleting your account
 

@@ -24,6 +24,7 @@ Every endpoint, grouped by what it does. Read [Conventions](/api-and-integration
 | [Activity](/api-and-integrations/reference/activity) | The feed, Online Now, New From Friends and Highlights |
 | [Users](/api-and-integrations/reference/users-and-profiles) | Your account, other profiles, following, presence and privacy |
 | [Likes](/api-and-integrations/reference/likes) | Liking things |
+| [Comments](/api-and-integrations/reference/comments) | Reading and writing comments |
 | [Notifications](/api-and-integrations/reference/notifications) | Your notifications, including a live stream |
 | [Badges](/api-and-integrations/reference/badges) | Badges, pins and the leaderboard |
 | [Export](/api-and-integrations/reference/export) | Downloading all your data |

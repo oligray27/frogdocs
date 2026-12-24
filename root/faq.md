@@ -103,9 +103,17 @@ Custom backgrounds only show on desktop, so the button is greyed out on phones. 
 
 Click **Forgot password?** on the sign-in page and enter one of the recovery codes you saved when you signed up. FrogLog doesn't have your email, so without a code it can't reset your password for you. If you're still signed in somewhere, make a fresh set of codes now in **Profile > Settings > Logout & Other**. See [Recovery Codes](/profile-settings/account#recovery-codes).
 
+### Why do a post's comments change when I swipe through its screenshots?
+
+Comments belong to each screenshot, not to the post, so every screenshot has its own. See [Comments](/social/comments#comments-belong-to-the-thing-not-the-post).
+
+### How do I stop someone commenting on my things?
+
+[Block them](/social/privacy#blocking-someone), or change **Who Can Comment** in **Profile > Settings > Social Visibility** to limit comments to people you follow, or to nobody. You can also delete any comment on your own things.
+
 ### How do I report someone?
 
-Use the flag button in the top right corner of their card on the Users page, or on their list, screenshot or clip. For a game, click **⋯** in its details, then **Report**. See [Reporting someone](/social/privacy#reporting-someone).
+Use the flag button in the top right corner of their card on the Users page, or on their list. For a game, screenshot or clip, open it and click **⋯**, then **Report**. See [Reporting someone](/social/privacy#reporting-someone).
 
 ### How do I get a copy of my data?
 

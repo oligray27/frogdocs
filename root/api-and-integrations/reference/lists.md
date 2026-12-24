@@ -49,7 +49,7 @@ Your [lists](/library/lists). In the API they live under `/collections/lists`. G
 | `GET /collections/lists` | Your lists, in your order |
 | `GET /collections/lists/public` | Other people's public lists, with `owner_username`, `owner_avatar_url` and `owner_label` |
 | `GET /collections/lists/explore` | No key needed. Public lists with games in, from profiles shared outside FrogLog, most liked first (up to 200). Each has `owner_username`, `owner_avatar_url`, `owner_label`, `member_count`, `like_count` and its first five covers as `thumbnails`. |
-| `GET /collections/lists/:id` | One of your lists, with `like_count` and a `members` array. Each member also has `owner_status`, its status in your library. Add `?compareAs=<username>` to include someone you follow's status too (`compare_status`). |
+| `GET /collections/lists/:id` | One of your lists, with `like_count`, `comment_count` and a `members` array. Each member also has `owner_status`, its status in your library. Add `?compareAs=<username>` to include someone you follow's status too (`compare_status`). |
 | `POST /collections/lists` | Creates a list: `{ "name": "Kingdom Hearts", "description": "…", "is_public": true }`. `name` is required. `hero_img` and `title_img` are optional http(s) image URLs. |
 | `PUT /collections/lists/:id` | Updates a list's `name`, `description` and `is_public`. Send all three. Include `hero_img`, `title_img`, `title_img_scale`, `hero_pos_x` or `hero_pos_y` to change them (`null` removes an image or resets the scale or position); left out, they stay as they are. |
 | `DELETE /collections/lists/:id` | Deletes a list |

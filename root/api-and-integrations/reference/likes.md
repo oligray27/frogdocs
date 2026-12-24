@@ -21,7 +21,9 @@ All three endpoints take a **target type** and the target's ID:
 | `game_session` | Session on a regular game |
 | `live_service_session` | Session on a live service game |
 | `screenshot` | Screenshot |
+| `clip` | Clip |
 | `list` | List |
+| `comment` | [Comment](/api-and-integrations/reference/comments) |
 
 ## PUT /likes/:targetType/:targetId
 
@@ -32,7 +34,7 @@ curl -X PUT https://api.froglog.co.uk/api/likes/game_session/501 \
   -H "Authorization: Bearer flk_your_key_here"
 ```
 
-`400` if you try to like your own content. `404` if it doesn't exist or you can't see it.
+`400` if you try to like your own content. `403` if either of you has blocked the other. `404` if it doesn't exist or you can't see it.
 
 ## DELETE /likes/:targetType/:targetId
 

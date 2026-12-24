@@ -38,7 +38,7 @@ Every list has its own page. At the top are its name, who made it and when it wa
 
 Below them are the list's games as a grid of covers, with the same search, sort and cover size slider as your Games' grid view. Sort by **List order** (the creator's order), **Title**, **Release date** or **Date added**.
 
-On someone else's list, click the heart to like it. On a phone, **Back** at the top goes back to where you came from.
+On someone else's list, click the heart to like it, or the speech bubble to [comment](/social/comments). On a phone, **Back** at the top goes back to where you came from.
 
 ## Creating a list
 

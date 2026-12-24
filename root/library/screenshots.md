@@ -38,4 +38,4 @@ Each of your screenshots has three buttons:
 
 Other users can see the screenshots on any of your public games, from the game's details card on your profile or from your profile's **Screenshots** tab (see [Social](/social)), which gathers every screenshot you've uploaded, grouped by game. Screenshots on [private](/library/editing-games) games stay hidden.
 
-Other users can [like](/social/likes) your screenshots.
+Other users can [like](/social/likes) your screenshots and [comment](/social/comments) on them. Open a screenshot to see its comments.

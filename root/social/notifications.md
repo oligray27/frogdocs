@@ -15,7 +15,10 @@ FrogLog lets you know when something happens that involves you.
 | Notification | When |
 |---|---|
 | **[Name] followed you** | Someone starts following you |
-| **[Name] liked your …** | Someone likes one of your games, sessions, reviews, screenshots or lists. Click the link to go straight to it. |
+| **[Name] liked your …** | Someone likes one of your games, sessions, reviews, screenshots, clips, lists or comments. Click the link to go straight to it. |
+| **[Name] commented on your …** | Someone [comments](/social/comments) on one of your games, sessions, screenshots, clips or lists. Click the link to open it at the comment. |
+| **[Name] replied to your comment on …** | Someone replies to a comment of yours |
+| **[Name] tagged you in a comment on …** | Someone tags you with @ in a comment |
 | **[Name] tagged you in a session note in …** | Someone [tagged you with @](/library/sessions) in the notes of one of their sessions. Click the game to go straight to the session. |
 | **You earned the Weekly Playtime Crown!** | You've played the most hours of anyone on FrogLog in the last 7 days |
 | **You lost the Weekly Playtime Crown** | Someone else has overtaken you |
@@ -46,7 +49,7 @@ FrogLog can also send notifications to your phone or computer, even when FrogLog
 2. When your browser asks, choose **Allow**.
 3. Click **Send Test Notification** to check it works.
 
-Push notifications are turned on separately for each device, so repeat this on every phone or computer you want them on. Click or tap a notification to go straight to whatever it's about.
+Push notifications are turned on separately for each device, so repeat this on every phone or computer you want them on. Click or tap a notification to go straight to whatever it's about. This also marks it as read in your Inbox.
 
 > **[Screenshot]** Profile > Settings > Notifications, with This Device set to On and a couple of devices listed.
 
@@ -66,6 +69,9 @@ Untick anything you don't want under **Notify Me About**. This applies to all yo
 |---|---|
 | **Follows** | Someone follows you |
 | **Likes** | Someone likes one of your sessions, reviews, screenshots, lists or games |
+| **Comments** | Someone comments on your session, screenshot, clip, game or list |
+| **Replies** | Someone replies to your comment |
+| **Comment Tags** | Someone tags you with @ in a comment |
 | **Session Tags** | Someone tags you with @ in their session notes |
 | **Weekly Crown Earned** | You take the Weekly Playtime Crown |
 | **Weekly Crown Lost** | Someone takes the Weekly Playtime Crown from you |

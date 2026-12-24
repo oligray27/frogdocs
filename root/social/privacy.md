@@ -49,21 +49,40 @@ People aren't told when you add them. If you're invisible to someone, following 
 
 ![The Invisible To setting, with one user added in Online & Sessions mode](/assets/fl-social-privacy/invisibleto.webp){width=60%}
 
+## Who can comment
+
+**Who Can Comment** in **Profile > Settings > Social Visibility** sets who can [comment](/social/comments) on your things: **Everyone**, **People I Follow** or **Nobody**. You can always comment on your own, and delete anyone's comments on them.
+
+## Blocking someone
+
+To stop someone interacting with you, block them in **Profile > Settings > Social Visibility**. Under **Blocked**, search for them and click **Block**. You can also tick **Block them too** when you report their profile.
+
+While someone is blocked:
+
+- Neither of you can like or comment on the other's things.
+- You don't see each other's comments anywhere.
+- Tagging each other doesn't send a notification.
+
+They aren't told. Blocking doesn't hide your profile from them, so add them to your [Invisible To](#invisible-to) list as well if you want that. To undo a block, click **Unblock**, then **Confirm?**.
+
+> **[Screenshot]** The Blocked setting with one user in the list.
+
 ## Reporting someone
 
-If someone's profile, game, review, session note, list, screenshot or clip breaks the rules (spam, harassment, explicit content, unmarked spoilers, impersonation), you can report it to FrogLog's admins. You need to be logged in.
+If someone's profile, game, review, session note, list, screenshot, clip or comment breaks the rules (spam, harassment, explicit content, unmarked spoilers, impersonation), you can report it to FrogLog's admins. You need to be logged in.
 
 - **A profile:** the flag button in the top right corner of their card on the Users page.
 - **A game or its review:** click **⋯** in the game's details, then **Report**.
 - **A session:** expand it in their sessions list, then click **Report**.
 - **A list:** the flag button on the list.
-- **A screenshot or clip:** open it, then click the flag beside the share and close buttons.
-- **On a [game page](/social/game-pages):** the flag on a review, or on a screenshot or clip once it's open.
-- **On the [Feed](/library/sessions#the-feed):** click **⋯** in a post's top right corner, then **Report**. For several screenshots posted together, open the one you mean and use the flag there.
+- **A screenshot or clip:** open it, then click **⋯** in its top right corner and choose **Report**.
+- **A comment:** click **Report** under it.
+- **On a [game page](/social/game-pages):** the flag on a review, or **⋯** then **Report** on a screenshot or clip once it's open.
+- **On the [Feed](/library/sessions#the-feed):** click **⋯** in a post's top right corner, then **Report**. For several screenshots posted together, open the one you mean and use its **⋯**.
 
 Pick a reason, add anything that would help in the box below it, and click **Send Report**. The person you reported isn't told, and nobody sees who sent a report except the admins. You can only report a thing once until an admin has looked at it.
 
-If you'd also like to stop someone seeing you, add them to your [Invisible To](#invisible-to) list.
+If you'd also like to stop someone interacting with you, [block them](#blocking-someone). To stop them seeing you, add them to your [Invisible To](#invisible-to) list.
 
 ## Your profile's look
 

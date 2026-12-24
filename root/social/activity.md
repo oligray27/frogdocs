@@ -24,7 +24,7 @@ On a phone, a scrolling strip under the navigation bar shows who's playing right
 
 ## Feed
 
-The middle of the page is the **Feed**: sessions with notes, the days people played, screenshots, clips, reviews, games started, finished or given up on, Up Next and list additions, and badges, newest first. Search it, filter it with `from:`, `game:`, `#` and `has:`, and switch between **Following** (the default) and **Everyone** with the button beside the search box. More loads as you scroll. See [The Feed](/library/sessions#the-feed) for everything it shows and how searching works.
+The middle of the page is the **Feed**: sessions with notes, the days people played, screenshots, clips, reviews, games started, finished or given up on, Up Next and list additions, and badges, newest first. Search it, filter it with `from:`, `game:`, `#` and `has:`, and switch between **Following** (the default) and **Everyone** with the button beside the search box. More loads as you scroll. On a computer, the expand button beside the search box hides everything but the Feed; click it again to bring the rest back. See [The Feed](/library/sessions#the-feed) for everything it shows and how searching works.
 
 Your own activity is included. To see only other people's, set **Profile > Settings > Social Visibility > Show My Own Activity** to **Hide**.
 
