@@ -1,5 +1,10 @@
 ---
 leafwiki_id: fl-api-ref-comments
+leafwiki_title: Comments
+leafwiki_created_at: "2026-12-25T00:01:03.638027016Z"
+leafwiki_updated_at: "2026-12-25T00:01:03.638027016Z"
+leafwiki_creator_id: system
+leafwiki_last_author_id: system
 ---
 # Comments
 
