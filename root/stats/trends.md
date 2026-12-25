@@ -10,13 +10,13 @@ leafwiki_last_author_id: system
 
 **Trends** draws your playtime as a chart, so you can see how it changes over time, compare yourself with friends, or see who's played a game the most.
 
-Trends is only available on desktop.
+On a phone, open Trends from the menu at the top of the screen.
 
 ![The Trends page with a few pens plotted on a time chart](/assets/fl-stats-trends/trends.webp)
 
 ## Setting up a chart
 
-Click **Chart Settings** to open the settings drawer. Make your changes, then click **Apply**.
+Click **Chart Settings** (on a computer, the round button in the bottom right corner). Make your changes, then click **Apply**.
 
 ### Query By
 
@@ -61,6 +61,10 @@ Use **Apply this stat to all pens** to copy the first pen's statistic to the oth
 ### Time Period
 
 **Last 7 Days**, **Last 14 Days**, **Last 30 Days**, **Last 3 Months**, **Last 6 Months**, **Last Year**, or **Custom** with your own **From** and **To** dates.
+
+## Reading the chart on a phone
+
+Tap a **Time** chart, or drag across it, to pick a point. The key under the chart then shows each pen's figure for that day, week or month. On a **Bar** chart, tap a section to see its game, hours and share. Tap a pen in the key to hide or show it.
 
 ## What's included
 

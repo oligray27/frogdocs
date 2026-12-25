@@ -106,7 +106,7 @@ The bar at the top of the page (on a phone, the bar at the bottom) takes you to 
 | [Activity](/social/activity) | What you and the people you follow have been playing |
 | [Lists](/library/lists) | Collections of games you've put together |
 | [Stats](/stats) | Charts of your gaming history |
-| [Trends](/stats/trends) | Your play over time (desktop only) |
+| [Trends](/stats/trends) | Your play over time |
 | [Social](/social) | Other users and their profiles |
 | [Badges](/badges) | Badges you can earn |
 | What's New | Recent changes to FrogLog |
