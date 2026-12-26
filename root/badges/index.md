@@ -14,6 +14,13 @@ The [Badge Catalogue](/badges/catalogue) lists every badge and what it takes.
 
 ![The Badges page, showing the summary, leaderboard and a few ladder cards](/assets/fl-badges/badgespage.webp)
 
+## Recently Earned and Close to Earning
+
+Under the summary and leaderboard are two short sections:
+
+- **Recently Earned**: the last four badges or tiers you earned.
+- **Close to Earning**: up to four ladder tiers you're at least 60% of the way to, nearest first, with how much is left.
+
 ## Two kinds of badge
 
 ### Ladders
@@ -30,6 +37,21 @@ The rest are one-off badges, in four groups:
 - **Connections**: linking your platforms and using automatic tracking.
 - **Commemorative**: being an early member, or holding the Weekly Playtime Crown.
 - **Secrets**: a few hidden badges you'll have to find for yourself. They show as **Hidden Badge** until you earn them.
+
+## Badge details
+
+Click any badge to see more about it. **Hidden Badge** cards don't open.
+
+For a ladder, you see:
+
+- All five tiers, with what each one takes. Tiers you've earned show the date, and the rest show how far off you are.
+- A graph of your progress over time, with a dot where you reached each tier. Hover over a dot, or tap it, to see the date and your count that day.
+
+The dates here are when you really reached each tier, so they can be earlier than the date on the badge's card, which is when FrogLog awarded it. The graph's line is smoothed. Badges that count things without a date, such as ratings and reviews, don't have a graph.
+
+One-off badges show what they're for and when you earned them.
+
+> **[Screenshot]** A ladder badge's details on a computer, with the graph on the left and the five tiers on the right.
 
 ## What counts
 

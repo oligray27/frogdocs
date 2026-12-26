@@ -18,7 +18,7 @@ Show some love for other people's gaming by liking it. Look for the heart button
 - **One-line posts** in the Activity feed. The like goes to the game, the list, or the first of that day's sessions
 - [Comments](/social/comments)
 
-Click the heart to like something, and click it again to take your like back.
+Click the heart to like something, and click it again to take your like back. On games, reviews and lists, the heart shows how many likes they have.
 
 > **[Screenshot]** A details card with the heart and comment buttons. Replaces the old one, which showed the "Liked by" list.
 

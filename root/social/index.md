@@ -26,16 +26,14 @@ This section covers:
 
 - **Activity**: the [Feed](/library/sessions#the-feed), which you can search by hashtag, person, game or text, with who's online and Highlights beside it. See [Activity](/social/activity).
 - **Highlights** (phones): Activity's Highlights and New From Friends, which a computer shows beside the Feed.
-- **People**: everyone on FrogLog, described below.
+- **People**: where you find people and follow them, described below.
 
 ### People
 
 The **People** page has two views:
 
-- **All Users**: everyone on FrogLog.
-- **Following**: just the people you follow.
-
-Use **Search users...** to find someone by name.
+- **Discover**: three **Featured Users**, picked from the most active people you don't follow yet. To find anyone else, type their name in **Search users...**.
+- **Following**: the people you follow. Searching here looks through just them, including by the nicknames you've given them.
 
 ![The People page, showing a few user cards](/assets/fl-social/socialpage.webp)
 
@@ -55,10 +53,20 @@ At the bottom of each card:
 |---|---|
 | **View Profile** | Opens their FrogLog |
 | **Follow** / **Unfollow** | Follow or stop following them |
-| **Set nickname** | Give them a name that only you see, everywhere in FrogLog. Clear it to go back to their username. |
-| **Hide user** | Remove them from your People page. Unhide them from **Manage hidden users** in the toolbar. |
+| **⋯** | Opens a menu with the rest, below |
 
-Click a card to see their **profile card**, with their bio, stats, favourite games, Trophy Cabinet, Screenshot Showcase, and follower and like counts.
+The **⋯** menu has:
+
+| Option | What it does |
+|---|---|
+| **Set Nickname** | Give them a name that only you see, everywhere in FrogLog. Clear it to go back to their username. |
+| **Hide** | Remove them from your People page. Unhide them from **Manage hidden users** in the toolbar. |
+| **Report** | [Report](/social/privacy#reporting-someone) their profile to FrogLog's admins |
+| **Block** | [Block](/social/privacy#blocking-someone) them, or **Unblock** them if you already have |
+
+The same menu is on their profile card and at the top of their FrogLog, where it also has **Follow** and **Unfollow**, and **Unhide** if you've hidden them.
+
+Click a card to see their **profile card**, with their bio, stats, favourite games, Trophy Cabinet, Screenshot Showcase, and follower and like counts. The round button in the card's bottom corner opens a menu that takes you to their games, stats, lists and the other parts of their FrogLog.
 
 ![A user's profile card opened from the People page](/assets/fl-social/customprofilecard.webp){width=60%}
 

@@ -55,7 +55,7 @@ People aren't told when you add them. If you're invisible to someone, following 
 
 ## Blocking someone
 
-To stop someone interacting with you, block them in **Profile > Settings > Social Visibility**. Under **Blocked**, search for them and click **Block**. You can also tick **Block them too** when you report their profile.
+To stop someone interacting with you, click **⋯** on their card on the People page, on their profile card or at the top of their FrogLog, then **Block**. You can also tick **Block them too** when you report their profile, or search for them under **Blocked** in **Profile > Settings > Social Visibility**, which lists everyone you've blocked.
 
 While someone is blocked:
 
@@ -63,7 +63,7 @@ While someone is blocked:
 - You don't see each other's comments anywhere.
 - Tagging each other doesn't send a notification.
 
-They aren't told. Blocking doesn't hide your profile from them, so add them to your [Invisible To](#invisible-to) list as well if you want that. To undo a block, click **Unblock**, then **Confirm?**.
+They aren't told. Blocking doesn't hide your profile from them, so add them to your [Invisible To](#invisible-to) list as well if you want that. To undo a block, choose **Unblock** in the same **⋯** menu. You can also do it under **Blocked** in your settings: click **Unblock**, then **Confirm?**.
 
 > **[Screenshot]** The Blocked setting with one user in the list.
 
@@ -71,7 +71,7 @@ They aren't told. Blocking doesn't hide your profile from them, so add them to y
 
 If someone's profile, game, review, session note, list, screenshot, clip or comment breaks the rules (spam, harassment, explicit content, unmarked spoilers, impersonation), you can report it to FrogLog's admins. You need to be logged in.
 
-- **A profile:** the flag button in the top right corner of their card on the Users page.
+- **A profile:** click **⋯** on their card on the People page, on their profile card or at the top of their FrogLog, then **Report**.
 - **A game or its review:** click **⋯** in the game's details, then **Report**.
 - **A session:** expand it in their sessions list, then click **Report**.
 - **A list:** the flag button on the list.

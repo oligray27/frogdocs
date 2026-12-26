@@ -113,7 +113,7 @@ Comments belong to each screenshot, not to the post, so every screenshot has its
 
 ### How do I report someone?
 
-Use the flag button in the top right corner of their card on the Users page, or on their list. For a game, screenshot or clip, open it and click **⋯**, then **Report**. See [Reporting someone](/social/privacy#reporting-someone).
+Click **⋯** on their card on the People page or at the top of their FrogLog, then **Report**. For a list, use the flag button on it. For a game, screenshot or clip, open it and click **⋯**, then **Report**. See [Reporting someone](/social/privacy#reporting-someone).
 
 ### How do I get a copy of my data?
 
